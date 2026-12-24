@@ -1,7 +1,7 @@
 import type { NextApiRequest, NextApiResponse } from "next";
 
 // Asaas API configuration - get key from environment variables
-const ASAAS_API_KEY = process.env.ASAAS_API_KEY || "sua-chave-api-aaas-aqui";
+const ASAAS_API_KEY = process.env.ASAAS_API_KEY || "sua-chave-api-aaas-aqui"; // fix: node-fetch compatibility
 const ASAAS_BASE_URL = "https://api.asaas.com/v3";
 
 export default async function handler(
