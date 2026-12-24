@@ -1,5 +1,4 @@
 import type { NextApiRequest, NextApiResponse } from "next";
-import fetch from "node-fetch";
 
 // Asaas API configuration - get key from environment variables
 const ASAAS_API_KEY = process.env.ASAAS_API_KEY || "sua-chave-api-aaas-aqui";
