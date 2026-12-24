@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
+// force new build
   partialPrefetching: true,
   turbopack: {
     rules: {
