@@ -13,7 +13,7 @@ interface BetCardProps {
 
 export function BetCard({ id, title, amount, status, opponent, description }: BetCardProps) {
   const [isEditing, setIsEditing] = useState(false);
-  const [newStatus, setNewStatus] = useState(status);
+  const [newStatus, setNewStatus] = useState<"pending" | "active" | "won" | "lost">(status);
 
   return (
     <div className="bg-white dark:bg-zinc-800 rounded-lg shadow p-6 border border-zinc-200/50">
@@ -31,7 +31,7 @@ export function BetCard({ id, title, amount, status, opponent, description }: Be
           <select
             className="bg-zinc-100 dark:bg-zinc-700 rounded px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-primary"
             value={newStatus}
-            onChange={(e) => setNewStatus(e.target.value)}
+            onChange={(e) => setNewStatus(e.target.value as "pending" | "active" | "won" | "lost")}
             disabled={isEditing}
           >
             <option value="pending">Pending</option>

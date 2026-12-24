@@ -9,6 +9,7 @@ interface CreateBetFormProps {
     amount: number;
     opponent: string;
     description: string;
+    status: "pending" | "active" | "won" | "lost";
   }) => void;
 }
 
@@ -35,6 +36,7 @@ export function CreateBetForm({ onBetCreated }: CreateBetFormProps) {
       amount: amountNum,
       opponent: formData.opponent,
       description: formData.description,
+      status: "pending",
     });
 
     setFormData({
