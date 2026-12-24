@@ -1,6 +1,6 @@
 export default function handler(
-  req,
-  res
+  req: any,
+  res: any
 ) {
   // Rota temporária - Asaas será configurado depois
   res.status(200).json({ 
