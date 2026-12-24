@@ -12,6 +12,10 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  // Enable environment variables to be exposed to the browser
+  env: {
+    // Fallback values if not provided
+  },
 };
 
 export default nextConfig;
